@@ -49,3 +49,8 @@ app-example
 *.log
 *.tmp
 .DS_Store
+/android/.gradle
+/ios/Pods
+*.log
+*.tmp
+.DS_Store
